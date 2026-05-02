@@ -1,0 +1,15 @@
+{
+    "airports": {
+        "NDR": {"name": "Nador Airport", "city": "Nador", "country": "Morocco"},
+        "CMN": {"name": "Casablanca Airport", "city": "Casablanca", "country": "Morocco"},
+        "BRU": {"name": "Brussels Airport", "city": "Brussels", "country": "Belgium"},
+        "AMS": {"name": "Schiphol", "city": "Amsterdam", "country": "Netherlands"},
+        "MAD": {"name": "Madrid Barajas", "city": "Madrid", "country": "Spain"}
+    },
+    "routes": [
+        {"origin": "NDR", "dest": "CMN", "distance": 420, "frequency": 14},
+        {"origin": "NDR", "dest": "BRU", "distance": 1680, "frequency": 7},
+        {"origin": "NDR", "dest": "AMS", "distance": 1720, "frequency": 5},
+        {"origin": "NDR", "dest": "MAD", "distance": 860, "frequency": 4}
+    ]
+}
