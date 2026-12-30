@@ -14,6 +14,7 @@ def aggregate_to_gold():
     # KPIs quotidiens
     daily = df.groupby(['year', 'month', 'day']).agg(
         total_flights=('flight_id', 'count'),
+        operated_flights=('departure_delay_minutes', 'count'),
         total_revenue=('estimated_revenue', 'sum'),
         avg_delay=('departure_delay_minutes', 'mean')
     ).reset_index()

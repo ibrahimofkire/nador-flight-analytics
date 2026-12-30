@@ -19,3 +19,7 @@ def test_health():
     response = client.get("/health")
     assert response.status_code == 200
     assert response.json()["status"] == "healthy"
+
+def test_pagination_invalide():
+    assert client.get("/routes/top?page=0").status_code == 422
+    assert client.get("/routes/top?limit=-1").status_code == 422
